@@ -1,0 +1,8 @@
+{
+  "name": "Cinematic Film Studio",
+  "description": "Interactive documentary and motion-graphics film studio powered by the cloned cinematic-skill engine, procedural audio synthesis, and Gemini narration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
